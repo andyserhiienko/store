@@ -1,0 +1,70 @@
+.css-admin-consultations-list-container{
+	position: relative;
+	width: 100%;
+	min-height: 60px;
+	overflow: hidden;
+	margin-top: 10px;
+}
+
+.css-admin-consultations-list-container-inner{
+	display: block;
+	position: relative;
+	max-width: 960px;
+	margin: 0 70px;
+	overflow: hidden;
+}
+
+.css-admin-consultations-list-splitter-line{
+	padding-bottom: 10px;
+	border-bottom: 1px rgba(0,0,0,0.2) solid;
+}
+
+.css-admin-consultations-list-container-part-preview{
+	position: absolute;
+	width: 60px;
+	height: 60px;
+	margin-top: 0px;
+
+	top: 50%;
+	margin-top: -30px;
+
+	line-height: 55px;
+	text-align: center;
+	text-transform: uppercase;
+	background-color: rgba(52,73,94,1);
+	color: rgba(255,255,255,1.0);
+	font-size: 29px;
+	border-radius: 200px;
+}
+
+.css-admin-consultations-list-container-part-data{
+	position: relative;
+	width: 25%;
+	float: left;
+	padding-left: 5px;
+	padding-right: 5px;
+	overflow: hidden;
+	font-size: 15px;
+	text-align: center;
+	line-height: 60px;
+}
+
+.css-admin-consultations-list-container-part-comment{
+	width: 25% !important;
+	height: 0px;
+	min-height: 60px !important;
+	line-height: normal !important;
+}
+
+.css-admin-consultations-list-container-part-comment-inner{
+	white-space: normal !important;
+	line-height: normal !important;
+}
+
+.css-admin-consultations-list-container-part-select{
+	position: absolute;
+	width: 120px;
+	height: 100%;
+	top: 0px;
+	right: 0px;
+}

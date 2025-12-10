@@ -1,0 +1,22 @@
+<?php
+return [
+    'currencies_chunk_0' => 'Currency rate management',
+    'currencies_chunk_1' => 'Instantly change prices of all products',
+    'currencies_chunk_2' => 'In this section you can set the dependence of published product prices on the USD exchange rate. To do this, you only need to specify the value of the USD exchange rate relative to the currency you used when assigning product prices.',
+    'currencies_chunk_3' => 'Let’s assume',
+    'currencies_chunk_4' => 'You set all product prices in euros (EUR), and at that time the cost of 1 EUR was 1.16 USD. Over time, the rate of 1 EUR changed to 1.29 USD, and it became necessary to recalculate the prices of all published products.',
+    'currencies_chunk_5' => 'To do this, in the "<b>Previous rate</b>" field, enter the initial rate of 1.16 USD, and in the "<b>New rate</b>" field, respectively, 1.29 USD.',
+    'currencies_chunk_6' => 'As a result, after clicking the "Recalculate" button, the price of each published product will decrease by 15%.',
+    'currencies_chunk_7' => 'To recalculate, specify the cost of 1 USD in rubles:',
+    'currencies_chunk_8' => 'Previous cost of 1 USD',
+    'currencies_chunk_9' => 'New cost of 1 USD',
+    'currencies_chunk_10' => 'Recalculate',
+    'currencies_chunk_11' => 'Attention!',
+    'currencies_chunk_12' => 'The prices of all products published on your website will change by <b class="css-admin-text-title"></b>%. Continue?',
+    'currencies_chunk_13' => 'Please wait. The system is recalculating product prices. This may take several minutes.',
+	'currencies_chunk_14' => 'Yes',
+	'currencies_chunk_15' => 'No',
+    'currencies_chunk_16' => 'Waiting',
+    'currencies_chunk_17' => 'Waiting',
+    'currencies_chunk_18' => 'Price recalculation completed successfully',
+];

@@ -1,0 +1,105 @@
+@extends('admin.layouts.loaded.photo.index')
+
+<div class="css-admin-main-container">
+
+	<div class="css-admin-main-title-block">@lang('titles.photos')</div>
+
+		<div class="css-admin-content-common-outer" data-list="1504024297">
+			
+			<!--Начало Блок фото-->
+			<div class="css-admin-content-common-inner css-admin-content-common-clearfix">
+			
+			
+			<div class="css-admin-content-common-under">
+			
+			<!--Начало Содержимое-->
+			<div class="css-admin-content-common-structure">
+			
+			<div>
+				<div class="css-admin-content-common-preview-part css-admin-content-common-preview-part-default-photo">
+					<div class="css-admin-content-common-preview-part-image" style="background-image:url(/catalogtemp/1504024373_5728_small.jpg);"></div>
+					<div class="css-admin-content-common-block-download css-admin-content-common-block-download-visible"></div>
+				</div>
+			</div>
+			
+			
+			<div class="css-admin-content-common-about-text-part css-main-box-sizing">
+			
+				<a href="/catalog/product/1504024297" target="_blank">
+				
+					<b class="css-admin-content-about-title">Ф.М. Достоевский - Двойник</b>
+										
+				</a>
+			
+				<div class="css-admin-content-common-clearfix css-admin-common-info-part css-admin-content-common-structure-padding css-admin-common-info-part-desktop">
+				
+					<div class="css-admin-common-info-part-half css-main-float-left">
+						<b>@lang('common.publication_data'): <span>28 Авг 19:27</span></b>
+
+						<b>@lang('common.shows'): <span>326</span></b>
+					</div>
+				
+					<div class="css-admin-common-info-part-half css-main-float-right">
+						<b>@lang('common.comments'): <span>0</span></b>
+					
+						<b>@lang('common.likes'): <span>0</span></b>
+					</div>	
+				
+				</div>
+
+				<div class="css-admin-content-common-clearfix css-admin-common-info-part css-admin-content-common-structure-padding css-admin-common-info-part-mobile">
+				
+					<div class="css-admin-main-position-center">
+						<a class="css-admin-content-common-notes-mark css-admin-content-common-notes-date">28 Авг 19:27</a>
+						
+						<a class="css-admin-content-common-notes-mark css-admin-content-common-notes-views">326</a>	
+					</div>
+					
+					<div class="css-admin-main-position-center">
+						<a class="css-admin-content-common-notes-mark css-admin-content-common-notes-comments">0</a>
+					
+						<a class="css-admin-content-common-notes-mark css-admin-content-common-notes-like">0</a>
+					</div>
+					
+				</div>
+			
+			
+			</div>	
+			
+			</div>
+			<!--Завершение Содержимое-->
+			
+			</div>
+			
+			
+			</div>
+			<!--Завершение Блок фото-->
+			
+			<!--Начало Метки-->
+			<div class="css-admin-content-common-structure css-admin-content-common-structure-padding css-admin-content-common-structure-padding-mobile css-main-box-sizing css-admin-content-common-clearfix">
+				
+				<div class="css-admin-content-common-marker-block css-main-float-left css-admin-content-common-marker-block-general" data-general="1504024297" title="@lang('common.on_main_page')">
+				</div>
+				
+				<div class="css-admin-content-common-marker-block css-main-float-left css-admin-content-common-marker-block-hide" data-hide="1504024297" title="@lang('common.hide_on_page')">
+				</div>
+				
+				<div class="css-admin-content-common-marker-block css-main-float-left css-admin-content-common-marker-block-new" data-new="1504024297" title="@lang('common.content_placed_on_recomendations')">
+				</div>
+				
+				
+				<div class="css-admin-content-common-marker-block css-main-float-right" data-input="1504024297" title="@lang('common.check')">
+					<input class="css-admin-content-common-marker-block-input-check" type="checkbox" value="1504024297">
+				</div>
+				
+				<div class="css-admin-content-common-marker-block css-main-float-right css-admin-content-common-marker-block-edit" onmouseover="hint('admin_hint_edit');" title="@lang('common.edit')">
+				</div>
+				
+			</div>	
+			<!--Завершение Метки-->
+			
+		</div>
+
+
+
+</div>

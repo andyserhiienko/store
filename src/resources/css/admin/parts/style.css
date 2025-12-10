@@ -1,0 +1,179 @@
+  :root{
+    --container-width: 50vw; /* основа — 50% от ширины вьюпорта */
+    --container-max: 800px;  /* максимальная ширина контейнера */
+    --top-height: 420px;     /* примерная высота верхнего блока */
+    --cell-vertical-padding: 14px; /* равномерные вертикальные отступы у нижних блоков */
+    --gap-between-blocks: 20px; /* вертикальный gap между верхним блоком и строкой блоков */
+  }
+
+  /* Центрирование по вертикали и горизонтали всего документа */
+  html, body {
+    height: 100%;
+    margin: 0;
+  }
+  body{
+    display: flex;
+    align-items: center;      /* вертикальное центрирование */
+    justify-content: center;  /* горизонтальное центрирование */
+    background: #f5f7fa;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+
+  /* Контейнер ограничивает ширину и содержит все блоки */
+  .css-admin-parts-wrapper{
+    display: flex;
+    width: 100%;
+    max-width: 1250px;
+    height: calc(100vh - 104px);
+    box-sizing: border-box;
+    gap: 0;
+  }
+
+  .css-admin-parts-left-block {
+    width: 70%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .css-admin-parts-right-block {
+    width: 30%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: 100vh;
+    background: rgba(255,255,255,1);
+    text-align: center;
+    justify-content: center;
+  }
+
+  /* Верхний блок — ширина 100% от wrapper (т.е. 50% страницы, но не больше 800px) */
+  .css-admin-parts-top-block{
+    width: 100%;
+    height: var(--top-height);
+    background: linear-gradient(180deg,#ffffff,#e9eef7);
+    border: 1px solid rgba(208, 215, 230, 1);
+    box-shadow: 0 6px 16px rgba(18,35,64,0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin-bottom: var(--gap-between-blocks);
+  }
+
+  /* Строка из 5 блоков: их суммарная ширина = 100% wrapper; используем grid без горизонтальных gap */
+  .css-admin-parts-preview-row{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 равных колонок, суммарно 100% */
+    /* не задаём column-gap — иначе суммарная ширина превысит 100% */
+    box-sizing: border-box;
+  }
+
+  /* Каждый из 5 блоков */
+  .css-admin-parts-cell{
+    box-sizing: border-box;
+    /* равномерные вертикальные отступы (padding) */
+    padding: var(--cell-vertical-padding) 8px;
+    border-radius: 8px;
+    border: 1px solid rgba(215, 223, 233, 1);
+    background: rgba(255, 255, 255, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    min-height: 86px; /* минимум по высоте, можно менять */
+  }
+
+  /* Небольшая адаптивность: на очень узких экранах сделаем строки переноситься */
+  @media (max-width: 420px) {
+    .css-admin-parts-wrapper{
+      width: calc(90vw); /* немного меньше, чтобы оставить отступы экрана */
+    }
+    .row{
+      grid-template-columns: repeat(2, 1fr); /* на узких экранах — 2 колонки */
+      gap: 8px;
+    }
+    /* чтобы сохранить ровное распределение при переносе, можно оставить последние элементы на новой строке */
+  }
+
+  /* Адаптив: планшеты и мобильные устройства */
+  @media (max-width: 1024px) {
+    .css-admin-parts-wrapper {
+      flex-direction: column; /* вертикальный стек блоков */
+    }
+    
+    .css-admin-parts-left-block, 
+    .css-admin-parts-right-block {
+      width: 100%;
+    }
+    .css-admin-parts-right-block {
+      max-height: 50vh; /* ограничение высоты для прокрутки */
+    }
+  }
+
+  @media (max-width: 600px) {
+    .css-admin-parts-right-block {
+      max-height: 40vh; /* на мобильных чуть меньше */
+    }
+  }
+
+.css-admin-parts-param-fieldset{
+  width: calc(100% - 4px - 2rem);
+  border: 2px solid rgba(0,0,0,0.5);
+  border-radius: 0px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.css-admin-parts-param-legend{
+  padding: 0 0.5rem; 
+  font-weight: 600; 
+  color: rgba(0,0,0,1);
+}
+
+.css-admin-parts-param-input-wrapper{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.css-admin-parts-param-input{
+  flex: 1;
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid rgba(204, 204, 204, 1);
+  border-radius: 0px;
+  text-align:center;
+  outline:none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.css-admin-parts-param-value-button,
+.css-admin-parts-param-value-select{
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid rgba(204, 204, 204, 1);
+  border-radius: 0px;
+  text-align:center;
+  outline:none;
+  font-size: 1rem;
+
+  cursor:pointer;
+}
+
+.css-admin-parts-param-add-new{
+  width:calc(100% + 4px);
+}
+
+.css-admin-parts-vertical-skew{
+  margin-top: 1rem; 
+}
+
+.css-main-box-sizing{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box; 
+}

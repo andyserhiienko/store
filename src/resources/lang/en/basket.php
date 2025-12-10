@@ -1,0 +1,27 @@
+<?php
+return [
+    'article' => 'Article',
+    'your_basket' => 'Your cart',
+    'heck_goods' => 'Check the items, change the quantity, or remove them before checkout.',
+    'photo' => 'Photo',
+    'remove' => 'Remove',
+    'waranty' => 'Secure payment guarantee. By clicking "Place order", you confirm your order.',
+    'promo' => 'Enter promo code',
+    'acepted' => 'Apply',
+    'result' => 'Total',
+    'discount' => 'Discount',
+    'delivery' => 'Delivery',
+    'result_between' => 'Subtotal',
+    'free' => 'Free',
+    'payment' => 'Payment',
+    'continue_shopping' => 'Continue shopping',
+    'clear' => 'Clear cart',
+    'redirect_to_goods' => 'Redirecting to products (placeholder)',
+    'promo_type' => 'Enter promo code',
+    'promo_accepted' => 'Promo code applied — 10% discount',
+    'promo_invalid' => 'Invalid promo code',
+    'empty' => 'Your cart is empty',
+    'order_placing' => 'Order placement — placeholder. Gathering data now',
+    'order_place' => 'Place an order',
+    'order_add_goods_to_continue' => 'Add products to continue.'
+];

@@ -1,0 +1,11 @@
+.css-admin-content-about-title{
+	display: block;
+	margin-bottom: 10px;
+}
+
+.css-admin-content-about-text {
+	width: 100%;
+	max-height: 9%;
+	overflow: hidden;
+	margin-bottom: 7px;
+}

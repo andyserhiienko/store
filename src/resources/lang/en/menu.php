@@ -1,0 +1,21 @@
+<?php
+return [
+    'to_home' => 'To website',
+    'main' => 'Home',
+    'goods' => 'Goods',
+    'posts' => 'Posts',
+    'pages' => 'Pages',
+    'load_files' => 'Uploaded files',
+    'audio' => 'Audio',
+    'video' => 'Video',
+    'photos' => 'Photos',
+    'archives' => 'Archives',
+    'events' => 'Events',
+    'orders' => 'Orders',
+    'consultations' => 'Consultations',
+    'filling_and_setting' => 'Content and settings',
+    'parts' => 'Sections',
+    'contacts' => 'Contacts',
+    'exchange' => 'Exchange rates',
+    'menu' => 'Menu',
+];

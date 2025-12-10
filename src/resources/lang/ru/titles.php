@@ -1,0 +1,26 @@
+<?php
+return [
+	'archives' => 'Архивы',
+    'audio' => 'Аудио',
+    'auth' => 'Авторизация',
+	'consultations' => 'Консультации',
+    'contacts' => 'Контакты',
+    'editor_contacts' => 'Редактор контактных данных',
+    'editor_curriencies' => 'Редактор валют',
+    'editor_goods' => 'Редактор товаров',
+    'editor_graphics' => 'Редактор графики',
+    'editor_posts' => 'Редактор публикаций',
+    'editor_parts' => 'Редактор разделов',
+	'events' => 'События',
+	'exchange' => 'Учёт курса валют',
+	'filling_and_setting' => 'Наполнение и настройка',
+    'load_files' => 'Загруженные файлы',
+	'orders' => 'Заказы',
+	'pages' => 'Страницы',
+	'parts' => 'Разделы',
+	'photos' => 'Фото',
+    'posts' => 'Публикации',
+    'title' => 'Авторизация',
+	'video' => 'Видео',
+];
+

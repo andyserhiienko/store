@@ -1,0 +1,85 @@
+.css-admin-bottom-block{
+  position:fixed;
+  display: block;
+  width:100%;
+  left:0px;
+  right:0px;
+  bottom:0px; 
+  background-color:rgba(52,73,94,1);
+  
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:45px 10px;
+  
+  z-index:3;
+}
+
+.css-admin-bottom-block-under{
+  position:relative;
+  display: block;
+  width:90%;
+  max-width:1260px;
+  margin:0px auto;
+  padding:10px;
+  text-align:right;
+}
+
+.css-admin-button{
+  min-width:110px;
+  padding:7px;
+  border:1px solid rgba(255,255,255,1);
+  background-color:rgba(0,0,0,0.1);
+  color:rgba(255,255,255,1);
+  outline:none;
+  cursor:pointer;
+}
+
+.css-admin-button:hover{
+  background-color:rgba(0,0,0,0.4);
+}
+
+.css-admin-file-button{
+  min-width:110px;
+  padding:3px;
+  border:1px solid #fff;
+  background-color:rgba(0,0,0,0.1);
+  color:#fff;
+  outline:none;
+  cursor:pointer;
+}
+
+.css-admin-selected{
+  padding:7px;
+  outline:none;
+  cursor:pointer;
+  border:1px solid rgba(255,255,255,1);
+  -webkit-box-sizing:border-box;
+  -moz-box-sizing:border-box;
+  box-sizing:border-box;
+}
+
+.css-admin-file-selected{
+  padding:3px;
+  outline:none;
+  cursor:pointer;
+  border:1px solid rgba(255,255,255,1);
+  -webkit-box-sizing:border-box;
+  -moz-box-sizing:border-box;
+  box-sizing:border-box;
+}
+
+@media (max-width:650px){
+  .css-admin-button,
+  .css-admin-file-button{
+    display:inline-block;
+    width:48%;
+    margin-bottom:4px;
+  }
+  
+  .admin-selected,
+  .css-admin-file-selected{
+    display:inline-block;
+    width:48%;
+    margin-bottom:4px;
+  }
+}

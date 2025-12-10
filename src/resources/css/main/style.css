@@ -1,0 +1,886 @@
+:root{--ztop1:9991;--ztop2:9992;}
+
+.css-main-container{
+    position: relative;
+    display: table;
+
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+
+    left: 0px;
+    right: 0px;
+}
+
+.css-main-under-main{
+    position: relative;
+    display: table-row;
+
+    width: 100%;
+    height: 100%;
+
+    left: 0px;
+    right: 0px;
+}
+
+.css-main-center-container {
+    display:block;
+    position: relative;
+    width: 90%;
+    max-width: 1260px;
+    margin: 0px auto;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    border:none;
+}
+
+.css-main-curtain{
+    display:block;
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    top:0px;
+    right:0px;
+    bottom:0px;
+    left:0px;
+
+    background-color:rgba(0,0,0,0.5);
+}
+
+.css-main-curtain-05{
+    background-color:rgba(0,0,0,0.5);
+}
+
+.css-main-curtain-03{
+    background-color:rgba(0,0,0,0.3);
+}
+
+
+/* === Begin Main Containers === */
+.css-main-basic-container{
+    display:block;
+    position:relative;
+
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+
+    padding:0px;
+    margin:0px;
+    white-space: nowrap;
+
+    text-decoration:none;
+    text-align:left;
+}
+
+.css-main-box-sizing{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box; 
+}
+
+.css-main-relative-position{
+    position:relative;
+}
+
+.css-main-absolute-position{
+    position:absolute;
+}
+
+.css-main-fixed-position{
+    position:fixed; 
+}
+
+.css-main-align-left{
+    text-align:left;
+}
+
+.css-main-align-center{
+    text-align:center;
+}
+
+.css-main-align-right{
+    text-align:right;
+}
+
+.css-main-vertical-align-middle{
+    vertical-align:middle !important;
+}
+
+.css-main-vertical-align-top{
+    vertical-align:top !important;
+}
+
+.css-main-display-line{
+    display:inline-block;
+    vertical-align:top;
+}
+
+.css-main-display-flex-nowrap{
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 0px;
+}
+
+.css-main-display-block{
+    display:block;
+}
+
+.css-main-display-none-important{
+    display:none !important;
+}
+
+.css-main-display-none{
+    display:none;
+}
+
+.css-main-display-inline-block{
+    display:inline-block;
+}
+
+.css-main-visibility-visible{
+    visibility:visible;
+}
+
+.css-main-visibility-hidden{
+    visibility:hidden;
+}
+
+.css-main-display-table{
+    display:table;
+    border-spacing: 0px;
+    border-collapse: collapse;
+}
+
+.css-main-display-table-cell{
+    display:table-cell;
+}
+
+.css-main-white-space-normal{
+    white-space: normal;
+}
+/* === End Main Containers === */
+
+/* === Begin Position === */
+.css-main-top-right-0{
+    top:0px;
+    right:0px;
+}
+
+.css-main-top-right-5{
+    top:5px;
+    right:5px;
+}
+
+.css-main-top-right-10{
+    top:10px;
+    right:10px;
+}
+
+.css-main-top-right-20{
+    top:20px;
+    right:20px;
+}
+
+.css-main-position-left-0{
+    left:0px;
+}
+
+.css-main-position-left-5{
+    left:5px;
+}
+
+.css-main-position-top-0{
+    top:0px;
+}
+
+.css-main-position-top-5{
+    top:5px;
+}
+
+.css-main-position-top-20{
+    top:20px;
+}
+
+.css-main-position-bottom-0{
+    bottom:0px;
+}
+
+.css-main-position-bottom-10{
+    bottom:10px;
+}
+
+.css-main-position-bottom-20{
+    bottom:20px;
+}
+
+.css-main-position-right-0{
+    right:0px;
+}
+
+.css-main-position-right-20{
+    right:20px;
+}
+
+.css-main-press-to-all-sides{
+    top:0px;
+    right:0px;
+    bottom:0px;
+    left:0px;
+}
+/* === End Position === */
+
+
+
+/* === Begin Padding === */
+.css-main-padding-0{
+    padding:0px;
+}
+
+.css-main-padding-5{
+    padding:5px;
+}
+
+.css-main-padding-10{
+    padding:10px;
+}
+
+.css-main-padding-20{
+    padding:20px;
+}
+
+.css-main-padding-right-5{
+    padding-right:5px;
+}
+
+.css-main-padding-right-10{
+    padding-right:10px;
+}
+
+.css-main-padding-right-30{
+    padding-right:30px;
+}
+
+.css-main-padding-left-5{
+    padding-left:5px;
+}
+
+.css-main-padding-left-10{
+    padding-left:10px;
+}
+
+.css-main-padding-bottom-5{
+    padding-bottom:5px;
+}
+
+.css-main-padding-bottom-10{
+    padding-bottom:10px;
+}
+
+.css-main-padding-top-5{
+    padding-top:5px;
+}
+
+.css-main-padding-top-10{
+    padding-top:10px;
+}
+
+.css-main-padding-left-100-prcnt{
+    padding-left:100%;
+}
+
+.css-main-padding-top-100-prcnt{
+    padding-top:100%;
+}
+
+.css-main-padding-bottom-50-prcnt{
+    padding-bottom:50%;
+}
+
+.css-main-padding-h-5{
+    padding:0px;
+    padding-top:5px;
+    padding-bottom:5px;
+}
+
+.css-main-padding-v-5{
+    padding:0px;
+    padding-top:5px;
+    padding-bottom:5px;
+}
+
+.css-main-padding-v-10{
+    padding:0px;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+/* === End Padding === */
+
+
+/* === Begin Marging === */
+.css-main-margin-0{
+    margin:0px;
+}
+
+.css-main-margin-5{
+    margin:5px;
+}
+
+.css-main-margin-10{
+    margin:10px;
+}
+
+.css-main-margin-top-5{
+    margin-top:5px;
+}
+
+.css-main-margin-top-10{
+    margin-top:10px;
+}
+
+.css-main-margin-top-35{
+    margin-top:35px;
+}
+
+.css-main-margin-bottom-5{
+    margin-bottom:5px;
+}
+
+.css-main-margin-bottom-10{
+    margin-bottom:10px;
+}
+
+.css-main-margin-v-5{
+    margin:0px;
+    margin-top:5px;
+    margin-bottom:5px;
+}
+
+.css-main-margin-v-10{
+    margin:0px;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+.css-main-margin-h-10{
+    margin:0px;
+    margin-left:10px;
+    margin-right:10px;
+}
+
+.css-main-margin-top-5{
+    margin-top:5px;
+}
+
+.css-main-margin-top-10{
+    margin-top:10px;
+}
+
+.css-main-margin-top-left-5{
+    margin-top:5px;
+    margin-left:5px;
+}
+
+.css-main-margin-top-right-5{
+    margin-top:5px;
+    margin-right:5px;
+}
+
+.css-main-margin-right-2{
+    margin-right:2px;
+}
+
+.css-main-margin-right-5{
+    margin-right:5px;
+}
+
+.css-main-margin-left-5{
+    margin-left:5px;
+}
+
+
+
+.css-main-margin-v-1-vw{
+    margin:0px;
+    margin-top:1vw;
+    margin-bottom:1vw;
+}
+
+
+.css-main-margin-top-90-perc{
+    margin-top:90%;
+}
+/* === End Marging === */
+
+
+
+
+/* === Begin Overflow === */
+
+.css-main-overflow-padding-5{
+    width:100%;
+    height:calc(100% - 5px);
+    overflow:hidden;
+}
+
+.css-main-overflow-hidden{
+    overflow:hidden;
+}
+
+.css-main-overflow-scroll{
+    overflow:scroll;
+}
+
+.css-main-overflow-scroll-y{
+    overflow-y:auto;
+}
+
+.css-main-overflow-scroll-x-scroll{
+    overflow-y:scroll;
+}
+
+.css-main-overflow-scroll-y-scroll{
+    overflow-y:scroll;
+}
+
+.css-main-overflow-scroll-none-x{
+    overflow-x:hidden !important;;
+}
+
+.css-main-overflow-scroll-none-y{
+    overflow-y:hidden !important;;
+}
+
+/* === End Overflow === */
+
+/* ==== Begin float block === */
+
+.css-main-float-left{
+    float:left;
+}
+
+.css-main-float-right{
+    float:right;
+}
+
+.css-main-clear-both{
+    clear:both;
+}
+
+/* Каждый первый элемент */
+.css-main-clear-both-1:nth-child(odd){
+    clear:both;
+}
+
+/* ==== End float block === */
+
+
+/* ==== Begin dynamic sizes === */
+.css-main-width-100{
+    width:100%;
+}
+
+.css-main-width-20{
+    width:20%;
+}
+
+.css-main-width-30{
+    width:30%;
+}
+
+.css-main-width-49-0{
+    width:49%;
+}
+
+.css-main-width-49{
+    width:49.6%;
+}
+
+.css-main-width-25{
+    width:25.0%;
+}
+
+.css-main-width-50{
+    width:50%;
+}
+
+.css-main-width-66{
+    width:66%;
+}
+
+.css-main-width-33{
+    width:33.0%;
+}
+
+
+
+.css-main-width-3-vw{
+    width:3vw;
+}
+
+.css-main-width-5-vw{
+    width:5vw;
+}
+
+.css-main-width-20-vw{
+    width:20vw;
+}
+
+.css-main-width-40-vw{
+    width:40vw;
+}
+
+.css-main-width-static-100{
+    min-width:100px;
+}
+
+
+
+.css-main-min-width-100{
+    min-width:100%;
+}
+
+.css-main-min-width-vw-100{
+    min-width:100vw;
+}
+
+
+.css-main-height-100{
+    height:100%;
+}
+
+.css-main-height-105{
+    height:105%;
+}
+
+.css-main-height-50{
+    height:50%;
+}
+
+.css-main-height-30{
+    height:30%;
+}
+
+
+
+.css-main-min-height-100{
+    min-height:100%;
+}
+
+
+
+.css-main-height-vh-100{
+    height:100vh;
+}
+
+.css-main-min-height-vh-100{
+    min-height:100vh;
+}
+
+/* ==== End dynamic sizes === */
+
+
+
+/* ==== Begin static sizes === */
+.css-main-height-static-30{
+    height:30px;
+    overflow:hidden;
+}
+
+.css-main-height-static-90{
+    height:90px;
+}
+
+.css-main-height-static-150{
+    height:150px;
+    overflow:hidden;
+}
+
+.css-main-height-static-200{
+    height:200px;
+    overflow:hidden;
+}
+
+.css-main-height-static-250{
+    height:250px;
+    overflow:hidden;
+}
+
+.css-main-height-static-350{
+    height:350px;
+    overflow:hidden;
+}
+
+
+.css-main-width-static-40{
+    width:40px !important;
+    overflow:hidden;
+}
+
+.css-main-width-static-50{
+    width:50px !important;
+    overflow:hidden;
+}
+
+.css-main-width-static-150{
+    width:150px;
+    overflow:hidden;
+}
+
+.css-main-width-static-200{
+    width:200px;
+    overflow:hidden;
+}
+/* ==== End static sizes === */
+
+
+
+/* ==== Begin viewport sizes === */
+.css-main-viewport-width-100{
+    width:100vw;
+}
+
+.css-main-viewport-height-100{
+    height:100vh;
+}
+/* ==== End viewport sizes === */
+
+
+
+/* ==== Begin static sizes (correct) === */
+.css-main-width-100-correct-15{
+    width: calc(102% + 15px);
+}
+
+.css-main-height-100-correct-15{
+    height: calc(102% + 15px);
+}
+/* ==== Begin static sizes (correct) === */
+
+
+
+/* ==== Begin static sizes (Pixels) === */
+
+.css-main-square-20-px{
+    width:20px;
+    height:20px;
+    padding:0px;
+    border:none;
+}
+
+.css-main-square-30-px{
+    width:30px;
+    height:30px;
+    padding:0px;
+    border:none;
+}
+
+.css-main-square-35-px{
+    width:35px;
+    height:35px;
+    padding:0px;
+    border:none;
+}
+
+.css-main-square-40-px{
+    width:40px;
+    height:40px;
+    padding:0;
+    border:none;
+}
+
+.css-main-square-250-px{
+    width:250px;
+    height:250px;
+    padding:0px;
+    border:none;
+}
+
+/* ==== End static sizes (Pixels) === */
+
+
+
+/* ==== Begin static sizes (Viewports) === */
+
+.css-main-square-12-5-vw{
+    width:12.5vw !important;
+    height:12.5vw !important;
+}
+
+/* ==== End static sizes (Viewports) === */
+
+
+/* ==== Begin z-index === */
+.css-main-z-minus-3{
+    z-index:-3;
+}
+
+.css-main-z-0{
+    z-index:0;
+}
+
+.css-main-z-1{
+    z-index:1;
+}
+
+.css-main-z-2{
+    z-index:2;
+}
+
+.css-main-z-100{
+    z-index:100;
+}
+
+.css-main-z-99{
+    z-index:99;
+}
+
+.css-main-z-999{
+    z-index:999;
+}
+
+
+.css-main-z-99900{
+    z-index:99900;
+}
+
+.css-main-z-99901{
+    z-index:99901;
+}
+
+/* ==== End z-index === */
+
+
+.css-main-background-image-position-center{
+    background-position:center;
+}
+
+.css-main-background-image-position-center-top{
+    background-position:center top;
+}
+
+.css-main-background-image-position-center-bottom{
+    background-position:center bottom;
+}
+
+.css-main-background-image-no-repeat{
+    background-repeat:no-repeat;
+}
+
+.css-main-background-image-repeat-x{
+    background-repeat:repeat-x;
+}
+
+.css-main-background-image-repeat-y{
+    background-repeat:repeat-y;
+}
+
+.css-main-background-image-size-100-auto{
+    background-size: 100% auto;
+}
+
+.css-main-background-image-size-100{
+    background-size: 100% 100%;
+}
+
+.css-main-background-image-size-cover{
+    background-size: cover;
+}
+
+
+
+/* ==== Begin Containers === */
+.css-main-inner-container{
+    position:relative;
+    display:block;
+    
+    width:100%;
+    height:100%;
+    
+    top:0px;
+    left:0px;
+    right:0px;
+    bottom:0px;
+    
+    overflow:hidden;
+    overflow-x:auto;
+    text-align:center;
+}
+
+.css-main-container-table{
+    display:table;
+    width:100%;
+    height:100%;
+    table-layout: fixed;
+    
+    padding:0px;
+    margin:0px;
+    border-spacing: 0px;
+    border-collapse: collapse;
+}
+
+.css-main-container-td{
+    display:table-cell;
+    width:100%;
+    height:100%;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align:center;
+    vertical-align:middle;
+}
+
+.css-main-container-outer{
+    position:relative;
+    display:inline-block;
+}
+/* ==== End Containers === */
+
+.css-main-text-mirror-y{ 
+    transform: rotateY(180deg);
+    unicode-bidi: bidi-override;
+    direction: rtl;
+}
+
+.css-main-mirror-y{
+    -moz-transform: scaleY(-1);
+    -o-transform: scaleY(-1);
+    -webkit-transform: scaleY(-1);
+    transform: scaleY(-1);
+    filter: FlipV;
+    -ms-filter: "FlipV";
+}
+
+.css-main-mirror-x{
+    -moz-transform: scaleX(-1);
+    -o-transform: scaleX(-1);
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+    filter: FlipH;
+    -ms-filter: "FlipH";
+}
+
+.css-main-todo{
+    background-color:rgba(123,76,185,0.5);
+    border:1px solid #000;
+}
+
+.css-main-color-red{
+    color:rgba(219,0,0,1); 
+}
+
+.css-main-color-green{
+    color:rgba(0,219,0,1); 
+}
+
+.css-main-test{
+    display: inline-block;
+    background-color: rgba(111,23,57,0.4) !important;
+    text-align: center;
+}
+
+.css-main-cursor-pointer{
+    cursor: pointer;
+}

@@ -1,0 +1,20 @@
+<?php
+return [
+    'accept' => 'Apply',
+    'check' => 'Select',
+    'closed' => 'Close',
+    'comments' => 'Comments',
+    'content_placed_on_recomendations' => 'This item is in the “Recommended” section',
+    'edit' => 'Edit',
+    'hide' => 'Hide',
+    'hide_on_page' => 'Hidden. Not displayed on the website',
+    'likes' => 'Likes',
+    'reset' => 'Deselect',
+    'remove' => 'Delete',
+    'select_all' => 'Select all',
+    'show' => 'Show',
+    'shows' => 'Views',
+    'on_main_page' => 'On the main page',
+    'publication_data' => 'Publication date',
+    'with_select' => 'With selected',
+];
